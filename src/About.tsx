@@ -6,7 +6,7 @@ export default function About() {
         <div>
           <p>
             Touring musician turned Full Stack Software Engineer with a passion
-            for solving complex problems and writing clean code. 6+ years
+            for solving complex problems and writing clean code. 7+ years
             experience building scalable and reliable customer facing web
             applications.
           </p>
