@@ -1,49 +1,67 @@
+import Reveal from "./Reveal";
+
 export default function Experience() {
   return (
-    <section className="section info">
-      <p className="min-width-col">EXPERIENCE</p>
-      <div>
-        <div className="experience-item">
-          <p>RVOHealth, Software Engineer</p>
-          <br />
-          <p>June 2025 - Now</p>
-          <br />
-          <p>
-            Integrated third party OAuth Provider into a greenfield application,
-            enabling SSO across new an existing domains for a seamless user
-            experience that increased user retention. Built and maintained
-            deployment pipelines for continuous integration and established git
-            practices for effective versioning, allowing the team to hit
-            production release dates. Mentored junior engineers on clean coding
-            practices.
-          </p>
-        </div>
-        <div className="experience-item">
-          <p>Asurion, Software Engineer</p>
-          <br />
-          <p>June 2018 - September 2024</p>
-          <br />
-          <p>
-            Developed enterprise level customer facing applications ensuring
-            site reliability at 99.9% uptime, effective scaling for 10,000+
-            claims filed per day, and seamless user experience. Senior engineer
-            on the web platform team, laying the foundation for the React based
-            user interface used by 10+ concurrent developers, Node.js
-            microservice architecture for the api layer, and AWS based cloud
-            architecture. Mentored junior engineers on clean coding practices.
-          </p>
-        </div>
+    <Reveal variant="fade">
+      <section className="section info">
+        <p className="min-width-col">EXPERIENCE</p>
         <div>
-          <p>QNexis Inc, Fullstack Engineer</p>
-          <br />
-          <p>April 2018 - June 2018</p>
-          <br />
-          <p>
-            Provided front end and back end development on the LiinxPro
-            application on a small dedicated team.
-          </p>
+          <Reveal variant="slideLeft" delayMs={40}>
+            <div className="experience-item">
+              <p>Senior Software Engineer, RVOHealth</p>
+              <br />
+              <p>2025–Present</p>
+              <br />
+              <ul>
+                <li>
+                  Integrated Azure AD B2C OAuth into a greenfield Next.js app,
+                  enabling SSO across domains and increasing retention by 7%.
+                </li>
+                <li>
+                  Designed Zoom session recording persistence in S3 and secure
+                  health-coach access via time-limited AWS pre-signed URLs,
+                  balancing easy playback with least-privilege media access.
+                </li>
+                <li>
+                  Built and maintained GitHub Actions + Netlify CI/CD and git
+                  practices that kept the team on production release dates.
+                </li>
+                <li>
+                  Mentored junior engineers on clean code, DRY design, small
+                  functions, and avoiding side effects.
+                </li>
+              </ul>
+            </div>
+          </Reveal>
+          <Reveal variant="slideRight" delayMs={80}>
+            <div className="experience-item">
+              <p>Software Engineer, Asurion</p>
+              <br />
+              <p>2018–2024</p>
+              <br />
+              <ul>
+                <li>
+                  Developed enterprise customer-facing applications with 99.9%
+                  uptime, scaling to 10,000+ claims filed per day.
+                </li>
+                <li>
+                  Improved authentication with third-party integrations,
+                  increasing throughput by 10% via A/B testing and metrics
+                  monitoring.
+                </li>
+                <li>
+                  Added a Node.js caching layer that reduced API latency from up
+                  to ~4s to ~200ms.
+                </li>
+                <li>
+                  Collaborated with product and operations to deliver reliable,
+                  high-impact user journeys under real production load.
+                </li>
+              </ul>
+            </div>
+          </Reveal>
         </div>
-      </div>
-    </section>
+      </section>
+    </Reveal>
   );
 }
